@@ -27,4 +27,4 @@ Its goal is to make internal part layout and hit locations easier to inspect by 
 
 - Build with `C:\Windows\Microsoft.NET\Framework\v4.0.30319\MSBuild.exe PartsVisual\PartsVisual.sln /p:Configuration=Release`
 - Release output is written to `PartsVisual\src\bin\dist`
-- The project includes a post-build deploy step that copies the DLL into `D:\Games\WarOnTheSea\BepInEx\plugins`
+- The project includes an optional post-build deploy step when `GamePluginsPath` or `WOTS_GAME_PLUGINS_PATH` is set
